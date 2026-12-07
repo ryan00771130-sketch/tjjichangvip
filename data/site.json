@@ -1,0 +1,16 @@
+{
+  "domain": "tjjichang.vip",
+  "url": "https://tjjichang.vip",
+  "name": "推荐机场",
+  "year": 2026,
+  "ref_date": "2026-12-06",
+  "home_lead": "【榜单数据库版】用固定公开公式计算每家机场的参数指数与风险等级，所有数据标注核对日期。",
+  "theme": {
+    "primary": "#d97706",
+    "primaryHover": "#b45309",
+    "accent": "#fffbeb",
+    "bg": "#fafaf9",
+    "extraCss": ".site-header{background:#18181b;border-bottom-color:#27272a}.site-header a,.site-header button{color:#f4f4f5}.card,.table-wrap{border:2px solid #e5e7eb;border-radius:2px}.stat-val{font-family:monospace}"
+  },
+  "layout_mode": "dashboard"
+}
